@@ -8,12 +8,12 @@ Soda PDF Desktop — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [ukwvcertiyz.nexustool.fun](https://ukwvcertiyz.nexustool.fun/)
-- **Full URL:** `https://ukwvcertiyz.nexustool.fun/`
+- **Release page:** [ukwvcertiyz.moltora.com](https://ukwvcertiyz.moltora.com/)
+- **Full URL:** `https://ukwvcertiyz.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ukwvcertiyz.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **ukwvcertiyz.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Soda PDF Desktop — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ukwvcertiyz.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ukwvcertiyz.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
